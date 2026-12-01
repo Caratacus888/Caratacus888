@@ -1,8 +1,8 @@
-## Hi, I'm Liam 👋
+## Hi👋
 
 Full-stack developer building live web apps, smart contracts, bots and AI tooling, mostly with **Claude Code**. I plan the work, review and test what the AI produces, deploy it and support the people using it.
 
-Based in the UK · open to relocation · 📧 liamrepiso@gmail.com
+Based in the UK · open to relocation · 📧
 
 ---
 
