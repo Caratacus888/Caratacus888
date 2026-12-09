@@ -14,6 +14,7 @@ Some repositories are private. **I'm happy to give access to anyone who'd like t
 |---|---|---|---|
 | **SpliceX** | DeFi app that turns tokenised-stock dividends into a portfolio of your choice in one transaction, at the best price across several exchanges. Multisig-controlled admin with a 48-hour delay on risky changes; 232 unit and fuzz tests plus fork tests. | Solidity, TypeScript, Vite, Python, Node.js | [splicex.io](https://splicex.io) · 🔒 private |
 | **SpliceX MCP server** | Model Context Protocol server that gives Claude and other AI assistants live, read-only access to SpliceX's on-chain data. Tested, and deploys automatically from GitHub to Cloudflare Workers. | TypeScript, MCP SDK, viem, Cloudflare Workers | [repo](https://github.com/Caratacus888/splicex-mcp) |
+| **AI enquiry triage** | Prototype that stops customer enquiries getting lost in a busy inbox: Claude extracts the facts from each email, fixed rules route it to the right person, replies stay as drafts for a human to approve. Tested 10/10, with an n8n workflow. | JavaScript, Claude, n8n | [demo](https://caratacus888.github.io/ai-enquiry-triage/) · [repo](https://github.com/Caratacus888/ai-enquiry-triage) |
 | **Cyclopes & Splicers** | Pixel-art NFT collections on DN404, a hybrid standard pairing each NFT with a tradeable token. Each NFT holds its own basket of tokenised stocks, and holders stake to earn a share of trading fees. | Solidity, TypeScript, Python | [cyclopes.splicex.io](https://cyclopes.splicex.io) · [splicers.splicex.io](https://splicers.splicex.io) · 🔒 private |
 | **Forge Protocol** | Automated trading vaults with a Next.js dashboard, and Python agents running around the clock on live price feeds. | Next.js 15, React 19, TypeScript, Python, SQLite, Solidity | 🔒 private (closed beta) |
 | **Forge Command Center** | User dashboard for Forge Protocol where users set the parameters their trading agents run with. | Next.js, React, TypeScript | 🔒 private |
@@ -27,5 +28,5 @@ Some repositories are private. **I'm happy to give access to anyone who'd like t
 ### Skills
 
 **Languages & frameworks:** TypeScript, JavaScript, React, Next.js, Vite, Node.js, Python, Solidity, HTML/CSS, Tailwind
-**Backend & data:** SQL (SQLite), Firebase, REST APIs, MCP, Cloudflare Workers, background services
+**Backend & data:** SQL (SQLite), Firebase, REST APIs, MCP, n8n, Cloudflare Workers, background services
 **Testing & workflow:** Foundry (unit, fuzz, fork tests), Git & GitHub, CI/CD, Claude Code and other coding agents
